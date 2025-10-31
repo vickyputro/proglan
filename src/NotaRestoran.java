@@ -72,7 +72,6 @@ public class NotaRestoran {
         double diskon = (total > 50000) ? total * 0.10 : 0;
         double totalBayar = total - diskon;
 
-
         System.out.println();
         System.out.println("Total        : Rp " + total);
         System.out.println("Diskon       : Rp " + diskon);
